@@ -1,0 +1,23 @@
+{
+  "name": "biq-bankr-skills",
+  "version": "1.0.0",
+  "description": "Three payment-guarded Bankr skills over the Blockchain IQ x402 API",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "sync": "node scripts/sync-shared.mjs",
+    "test": "node --test test/guard.test.mjs test/skills.test.mjs"
+  },
+  "dependencies": {
+    "@solana/kit": "8.7.0",
+    "@x402/core": "2.34.0",
+    "@x402/evm": "2.34.0",
+    "@x402/fetch": "2.34.0",
+    "@x402/svm": "2.34.0",
+    "viem": "2.58.14"
+  }
+}

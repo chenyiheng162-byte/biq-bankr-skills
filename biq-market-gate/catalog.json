@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "slug": "biq-market-gate",
+  "provider": "Blockchain IQ community skills",
+  "providerUrl": "https://github.com/chenyiheng162-byte/biq-bankr-skills",
+  "logo": null,
+  "demo": {
+    "title": "biq-market-gate.sh",
+    "language": "bash",
+    "code": "# free quote\nnode scripts/market-gate.mjs --symbol SOL\n# one purchase, max 0.01 USDC\nnode scripts/market-gate.mjs --symbol SOL --pay"
+  },
+  "setup": [
+    "Fund a dedicated wallet with a few cents of USDC",
+    "Set BANKR_API_KEY (Wallet API, read-write) or a local key file",
+    "Run without --pay to see the quote, then add --pay"
+  ],
+  "install": {
+    "type": "bankr",
+    "repoPath": "biq-market-gate",
+    "command": "install the biq-market-gate skill from https://github.com/chenyiheng162-byte/biq-bankr-skills/tree/main/biq-market-gate"
+  }
+}

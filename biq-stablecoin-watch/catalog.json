@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "slug": "biq-stablecoin-watch",
+  "provider": "Blockchain IQ community skills",
+  "providerUrl": "https://github.com/chenyiheng162-byte/biq-bankr-skills",
+  "logo": null,
+  "demo": {
+    "title": "biq-stablecoin-watch.sh",
+    "language": "bash",
+    "code": "# free quote\nnode scripts/stablecoin-watch.mjs --chain base --token USDC\n# one purchase, max 0.02 USDC\nnode scripts/stablecoin-watch.mjs --chain base --token USDC --pay"
+  },
+  "setup": [
+    "Fund a dedicated wallet with a few cents of USDC",
+    "Set BANKR_API_KEY (Wallet API, read-write) or a local key file",
+    "Run without --pay to see the quote, then add --pay"
+  ],
+  "install": {
+    "type": "bankr",
+    "repoPath": "biq-stablecoin-watch",
+    "command": "install the biq-stablecoin-watch skill from https://github.com/chenyiheng162-byte/biq-bankr-skills/tree/main/biq-stablecoin-watch"
+  }
+}

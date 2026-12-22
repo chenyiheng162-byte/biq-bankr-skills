@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "slug": "biq-oracle-check",
+  "provider": "Blockchain IQ community skills",
+  "providerUrl": "https://github.com/chenyiheng162-byte/biq-bankr-skills",
+  "logo": null,
+  "demo": {
+    "title": "biq-oracle-check.sh",
+    "language": "bash",
+    "code": "# free quote\nnode scripts/oracle-check.mjs --symbol cbBTC\n# one purchase, max 0.03 USDC\nnode scripts/oracle-check.mjs --symbol cbBTC --compare 62000 --pay"
+  },
+  "setup": [
+    "Fund a dedicated wallet with a few cents of USDC",
+    "Set BANKR_API_KEY (Wallet API, read-write) or a local key file",
+    "Run without --pay to see the quote, then add --pay"
+  ],
+  "install": {
+    "type": "bankr",
+    "repoPath": "biq-oracle-check",
+    "command": "install the biq-oracle-check skill from https://github.com/chenyiheng162-byte/biq-bankr-skills/tree/main/biq-oracle-check"
+  }
+}
